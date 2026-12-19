@@ -1,13 +1,16 @@
 <!doctype html>
 <html lang="id">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Posisi Kabupaten Sukoharjo pada kesiapan digital (IMDI) dan ekonomi (PDRB) dibandingkan dengan daerah lain.">
+  <meta name="description"
+    content="Posisi Kabupaten Sukoharjo pada kesiapan digital (IMDI) dan ekonomi (PDRB) dibandingkan dengan daerah lain.">
   <meta name="theme-color" content="#f4f6fb">
   <title>Dashboard Kesiapan Digital dan Ekonomi Kabupaten Sukoharjo</title>
   <link rel="stylesheet" href="./assets/css/dashboard.css">
 </head>
+
 <body>
   <div class="app-shell">
     <aside class="sidebar" aria-label="Navigasi dan kontrol dashboard">
@@ -22,10 +25,13 @@
           <div class="range-values"><span id="range-start-label">2022</span><span id="range-end-label">2025</span></div>
           <div class="range-slider" id="year-range">
             <div class="range-track"><span id="range-fill"></span></div>
-            <input id="year-start" data-k="start" type="range" min="2022" max="2025" step="1" value="2022" aria-label="Tahun awal rentang perubahan" aria-valuetext="2022, tahun awal rentang perubahan">
-            <input id="year-end" data-k="end" type="range" min="2022" max="2025" step="1" value="2025" aria-label="Tahun akhir, nilai KPI dan peringkat" aria-valuetext="2025, tahun nilai KPI dan peringkat">
+            <input id="year-start" data-k="start" type="range" min="2022" max="2025" step="1" value="2022"
+              aria-label="Tahun awal rentang perubahan" aria-valuetext="2022, tahun awal rentang perubahan">
+            <input id="year-end" data-k="end" type="range" min="2022" max="2025" step="1" value="2025"
+              aria-label="Tahun akhir, nilai KPI dan peringkat" aria-valuetext="2025, tahun nilai KPI dan peringkat">
           </div>
-          <div class="range-years" aria-hidden="true"><span>2022</span><span>2023</span><span>2024</span><span>2025</span></div>
+          <div class="range-years" aria-hidden="true">
+            <span>2022</span><span>2023</span><span>2024</span><span>2025</span></div>
         </fieldset>
       </div>
       <nav class="primary-nav" id="tabs" aria-label="Menu utama">
@@ -39,56 +45,419 @@
 
     <main class="main-content">
       <header class="page-header">
-        <div><p class="eyebrow">KABUPATEN SUKOHARJO</p><h1 id="page-title">Overview</h1><p id="page-subtitle">Indeks Masyarakat Digital Indonesia dan Produk Domestik Regional Bruto</p></div>
-        <button type="button" class="mobile-control-toggle" id="mobile-controls-toggle" aria-expanded="false" aria-controls="mobile-controls-panel"><span aria-hidden="true">⚙</span> Atur tampilan</button>
+        <div>
+          <p class="eyebrow">KABUPATEN SUKOHARJO</p>
+          <h1 id="page-title">Overview</h1>
+          <p id="page-subtitle">Indeks Masyarakat Digital Indonesia dan Produk Domestik Regional Bruto</p>
+        </div>
+        <button type="button" class="mobile-control-toggle" id="mobile-controls-toggle" aria-expanded="false"
+          aria-controls="mobile-controls-panel"><span aria-hidden="true">⚙</span> Atur tampilan</button>
       </header>
       <div class="mobile-controls-panel" id="mobile-controls-panel" hidden></div>
 
-          <section id="t-overview" data-page="overview" tabindex="-1">
-        <div class="page-filter"><label class="filter-caption" for="scope-overview">Cakupan pembanding</label><select id="scope-overview" data-k="scope" aria-label="Cakupan pembanding Overview"><option value="J">Jawa Tengah</option><option value="N">Seluruh Indonesia</option></select></div>
+      <section id="t-overview" data-page="overview" tabindex="-1">
+        <div class="page-filter"><label class="filter-caption" for="scope-overview">Cakupan pembanding</label><select
+            id="scope-overview" data-k="scope" aria-label="Cakupan pembanding Overview">
+            <option value="J">Jawa Tengah</option>
+            <option value="N">Seluruh Indonesia</option>
+          </select></div>
         <div class="grid kpi-grid" id="kpi-grid"></div>
         <div class="grid overview-grid">
-          <article class="card c7"><div class="card-heading"><div><p class="eyebrow">TREN TAHUNAN</p><h2 id="overview-chart-title">Kesiapan digital · tren tahunan</h2><p id="overview-chart-copy">Nilai kabupaten dibanding median pembanding</p></div><label class="select-label overview-select">Indikator<select id="overview-metric" data-k="overview-metric" aria-label="Indikator tren tahunan"><option value="digital">Kesiapan digital</option><option value="growth">Pertumbuhan ekonomi</option></select></label></div><div id="overview-chart"></div><div class="legend" id="overview-legend"></div></article>
-          <article class="card c5"><div class="card-heading"><div><p class="eyebrow">RINCIAN DIGITAL</p><h2>Rincian skor subpilar</h2><p>Selisih skor subpilar Sukoharjo terhadap median</p></div></div><div id="overview-subpillars"></div></article>
-          <article class="card c12 callout-card"><div><span class="callout-icon" aria-hidden="true">↗</span><div><h2>Telusuri peringkat dan sumber data</h2><p>Bandingkan daerah, lihat rincian indikator, atau periksa sumber dan metode yang digunakan.</p></div></div><button class="button-primary" type="button" data-go="metodologi">Data dan Metodologi <span aria-hidden="true">→</span></button></article>
+          <article class="card c7">
+            <div class="card-heading">
+              <div>
+                <p class="eyebrow">TREN TAHUNAN</p>
+                <h2 id="overview-chart-title">Kesiapan digital · tren tahunan</h2>
+                <p id="overview-chart-copy">Nilai kabupaten dibanding median pembanding</p>
+              </div><label class="select-label overview-select">Indikator<select id="overview-metric"
+                  data-k="overview-metric" aria-label="Indikator tren tahunan">
+                  <option value="digital">Kesiapan digital</option>
+                  <option value="growth">Pertumbuhan ekonomi</option>
+                </select></label>
+            </div>
+            <div id="overview-chart"></div>
+            <div class="legend" id="overview-legend"></div>
+          </article>
+          <article class="card c5">
+            <div class="card-heading">
+              <div>
+                <p class="eyebrow">RINCIAN DIGITAL</p>
+                <h2>Rincian skor subpilar</h2>
+                <p>Selisih skor subpilar Sukoharjo terhadap median</p>
+              </div>
+            </div>
+            <div id="overview-subpillars"></div>
+          </article>
+          <article class="card c12 callout-card">
+            <div><span class="callout-icon" aria-hidden="true">↗</span>
+              <div>
+                <h2>Telusuri peringkat dan sumber data</h2>
+                <p>Bandingkan daerah, lihat rincian indikator, atau periksa sumber dan metode yang digunakan.</p>
+              </div>
+            </div><button class="button-primary" type="button" data-go="metodologi">Data dan Metodologi <span
+                aria-hidden="true">→</span></button>
+          </article>
         </div>
       </section>
 
       <section id="t-indikator" data-page="indikator" tabindex="-1" hidden>
         <div class="grid indicator-grid">
-          <div class="page-filter indicator-filter"><label class="filter-caption" for="scope-indikator">Cakupan pembanding</label><select id="scope-indikator" data-k="scope" aria-label="Cakupan pembanding indikator"><option value="J">Jawa Tengah</option><option value="N">Seluruh Indonesia</option></select></div>
-          <article class="card c6"><div class="card-heading"><div><p class="eyebrow">DIGITAL · IMDI <span class="current-year"></span></p><h2>Skor empat pilar IMDI</h2><p id="pillar-copy">Nilai kabupaten, median, dan peringkat</p></div></div><div id="pillar-chart"></div><div class="legend"><span><i class="swatch orange"></i>Kabupaten</span><span><i class="swatch blue-dot"></i>Median pembanding</span></div></article>
-          <article class="card c6"><div class="card-heading"><div><p class="eyebrow">DIGITAL · IMDI <span class="current-year"></span></p><h2>Selisih skor subpilar dari median</h2><p id="subpillar-copy">Selisih skor dalam poin</p></div></div><div id="subpillar-chart"></div></article>
-          <article class="card c6"><div class="card-heading"><div><p class="eyebrow">EKONOMI · PDRB <span class="current-year"></span></p><h2>Pertumbuhan riil PDRB</h2><p>Laju tahunan PDRB harga konstan</p></div><span class="metric-value" id="growth-current"></span></div><div id="growth-chart"></div><div class="legend"><span><i class="swatch orange"></i>Kabupaten</span><span><i class="swatch blue-line"></i>Median pembanding</span></div></article>
-          <article class="card c6"><div class="card-heading"><div><p class="eyebrow">EKONOMI · PDRB <span class="current-year"></span></p><h2>PDRB per penduduk</h2><p>Harga berlaku · juta rupiah per penduduk</p></div><span class="metric-value" id="capita-current"></span></div><div id="capita-chart"></div><div class="legend"><span><i class="swatch orange"></i>Kabupaten</span><span><i class="swatch blue-line"></i>Median pembanding</span></div></article>
-          <article class="card c12"><div class="card-heading"><div><div><p class="eyebrow">HUBUNGAN ANTARINDIKATOR</p><h2>Hubungan digital dan ekonomi antardaerah</h2><p id="relationship-copy">Pola hubungan deskriptif antar daerah</p></div><div class="control-row"><label class="select-label">Indikator ekonomi<select id="relationship-economy" aria-label="Indikator ekonomi pada grafik"><option value="growth">Pertumbuhan ekonomi</option><option value="capita">PDRB per penduduk</option></select></label><label class="select-label">Tampilan grafik<select id="relationship-view" data-k="relationship-view" aria-label="Tampilan hubungan indikator"><option value="scatter">Plot sebar</option><option value="bars">Bandingkan daerah</option></select></label></div></div></div><div id="relationship-chart"></div><div class="legend" id="relationship-legend"><span><i class="swatch orange"></i>Kabupaten</span><span><i class="swatch gray"></i>Daerah lain</span><span><i class="swatch blue-line"></i>Median pembanding</span></div></article>
+          <div class="page-filter indicator-filter"><label class="filter-caption" for="scope-indikator">Cakupan
+              pembanding</label><select id="scope-indikator" data-k="scope" aria-label="Cakupan pembanding indikator">
+              <option value="J">Jawa Tengah</option>
+              <option value="N">Seluruh Indonesia</option>
+            </select></div>
+          <article class="card c6">
+            <div class="card-heading">
+              <div>
+                <p class="eyebrow">DIGITAL · IMDI <span class="current-year"></span></p>
+                <h2>Skor empat pilar IMDI</h2>
+                <p id="pillar-copy">Nilai kabupaten, median, dan peringkat</p>
+              </div>
+            </div>
+            <div id="pillar-chart"></div>
+            <div class="legend"><span><i class="swatch orange"></i>Kabupaten</span><span><i
+                  class="swatch blue-dot"></i>Median pembanding</span></div>
+          </article>
+          <article class="card c6">
+            <div class="card-heading">
+              <div>
+                <p class="eyebrow">DIGITAL · IMDI <span class="current-year"></span></p>
+                <h2>Selisih skor subpilar dari median</h2>
+                <p id="subpillar-copy">Selisih skor dalam poin</p>
+              </div>
+            </div>
+            <div id="subpillar-chart"></div>
+          </article>
+          <article class="card c6">
+            <div class="card-heading">
+              <div>
+                <p class="eyebrow">EKONOMI · PDRB <span class="current-year"></span></p>
+                <h2>Pertumbuhan riil PDRB</h2>
+                <p>Laju tahunan PDRB harga konstan</p>
+              </div><span class="metric-value" id="growth-current"></span>
+            </div>
+            <div id="growth-chart"></div>
+            <div class="legend"><span><i class="swatch orange"></i>Kabupaten</span><span><i
+                  class="swatch blue-line"></i>Median pembanding</span></div>
+          </article>
+          <article class="card c6">
+            <div class="card-heading">
+              <div>
+                <p class="eyebrow">EKONOMI · PDRB <span class="current-year"></span></p>
+                <h2>PDRB per penduduk</h2>
+                <p>Harga berlaku · juta rupiah per penduduk</p>
+              </div><span class="metric-value" id="capita-current"></span>
+            </div>
+            <div id="capita-chart"></div>
+            <div class="legend"><span><i class="swatch orange"></i>Kabupaten</span><span><i
+                  class="swatch blue-line"></i>Median pembanding</span></div>
+          </article>
+          <article class="card c12">
+            <div class="card-heading">
+              <div>
+                <div>
+                  <p class="eyebrow">HUBUNGAN ANTARINDIKATOR</p>
+                  <h2>Hubungan digital dan ekonomi antardaerah</h2>
+                  <p id="relationship-copy">Pola hubungan deskriptif antar daerah</p>
+                </div>
+                <div class="control-row"><label class="select-label">Indikator ekonomi<select id="relationship-economy"
+                      aria-label="Indikator ekonomi pada grafik">
+                      <option value="growth">Pertumbuhan ekonomi</option>
+                      <option value="capita">PDRB per penduduk</option>
+                    </select></label><label class="select-label">Tampilan grafik<select id="relationship-view"
+                      data-k="relationship-view" aria-label="Tampilan hubungan indikator">
+                      <option value="scatter">Plot sebar</option>
+                      <option value="bars">Bandingkan daerah</option>
+                    </select></label></div>
+              </div>
+            </div>
+            <div id="relationship-chart"></div>
+            <div class="legend" id="relationship-legend"><span><i class="swatch orange"></i>Kabupaten</span><span><i
+                  class="swatch gray"></i>Daerah lain</span><span><i class="swatch blue-line"></i>Median
+                pembanding</span></div>
+          </article>
         </div>
       </section>
 
       <section id="t-benchmark" data-page="benchmark" tabindex="-1" hidden>
-        <div class="page-filter benchmark-scope-filter"><label class="filter-caption" for="scope-benchmark">Cakupan pembanding</label><select id="scope-benchmark" data-k="scope" aria-label="Cakupan pembanding Benchmark"><option value="J">Jawa Tengah</option><option value="N">Seluruh Indonesia</option></select></div>
-        <nav class="subnav" aria-label="Bagian Benchmark Daerah" id="benchmark-nav"><button type="button" data-benchmark="ranking" aria-current="page">Peringkat</button><button type="button" data-benchmark="heatmap">Peta panas</button><button type="button" data-benchmark="similar">Daerah mirip</button><button type="button" data-benchmark="regional">Provinsi dan pulau</button></nav>
-        <div class="benchmark-toolbar card"><label class="select-label">Indikator<select id="benchmark-metric" aria-label="Indikator peringkat"><option value="digital">Kesiapan digital</option><option value="growth">Pertumbuhan ekonomi</option><option value="capita">Ekonomi per penduduk</option></select></label><label class="select-label" id="pillar-select-wrap" hidden>Pilar/subpilar<select id="benchmark-component" aria-label="Pilih pilar atau subpilar"></select></label><label class="select-label">Cakupan daerah<select id="benchmark-coverage" data-k="rank-view" aria-label="Cakupan daerah pada Benchmark"><option value="all">Semua</option><option value="top">10 teratas</option><option value="solo">Solo Raya</option><option value="near">Sekitar Sukoharjo</option></select></label></div>
-        <div class="benchmark-panel" data-panel="ranking"><article class="card"><div class="card-heading"><div><h2 id="rank-title">Peringkat daerah</h2><p id="rank-copy"></p></div><span class="source-badge" id="rank-n"></span></div><div id="rank-chart"></div></article></div>
-        <div class="benchmark-panel" data-panel="heatmap" hidden><article class="card"><div class="card-heading"><div><h2>Peta panas empat pilar</h2><p>Skor setiap daerah dalam cakupan pembanding</p></div></div><div class="table-wrap"><table id="heat-table-full"></table></div></article></div>
-        <div class="benchmark-panel" data-panel="similar" hidden><article class="card"><div class="card-heading"><div><h2>Daerah dengan profil paling mirip</h2><p>Jarak Euclidean pada skor-z dari empat pilar, pertumbuhan, dan PDRB per penduduk.</p></div></div><div class="control-row similarity-controls"><label class="select-label">Jumlah daerah<select id="similar-count"><option value="5">5 daerah</option><option value="10">10 daerah</option></select></label><label class="select-label">Bobot indikator digital–ekonomi<select id="similar-weight"><option value="90">Lebih menekankan digital</option><option value="67" selected>Seimbang</option><option value="40">Lebih menekankan ekonomi</option></select></label></div><div class="table-wrap"><table id="similar-table"></table></div></article></div>
-        <div class="benchmark-panel" data-panel="regional" hidden><div class="grid"><article class="card c7"><div class="card-heading"><div><h2 id="province-title">Perbandingan provinsi</h2><p id="province-copy">Median kabupaten/kota per provinsi</p></div></div><label class="select-label">Kelompok pulau<select id="island-filter"><option>Semua</option><option>Sumatera</option><option>Jawa</option><option>Bali dan Nusa Tenggara</option><option>Kalimantan</option><option>Sulawesi</option><option>Maluku dan Papua</option><option>Solo Raya</option></select></label><div id="province-chart"></div></article><article class="card c5" id="province-detail-card"><div class="card-heading"><div><h2 id="province-detail-title">Rincian provinsi</h2><p id="province-detail-copy"></p></div></div><div class="table-wrap"><table id="province-table"></table></div></article></div><article class="card"><div class="card-heading"><div><h2>Empat tipe perkembangan daerah</h2><p id="quadrant-copy">Perubahan digital 2022–2024 dan pertumbuhan ekonomi 2022–2025 dibanding median nasional.</p></div></div><div class="quadrant-grid" id="quadrants"></div></article></div>
+        <div class="page-filter benchmark-scope-filter"><label class="filter-caption" for="scope-benchmark">Cakupan
+            pembanding</label><select id="scope-benchmark" data-k="scope" aria-label="Cakupan pembanding Benchmark">
+            <option value="J">Jawa Tengah</option>
+            <option value="N">Seluruh Indonesia</option>
+          </select></div>
+        <nav class="subnav" aria-label="Bagian Benchmark Daerah" id="benchmark-nav"><button type="button"
+            data-benchmark="ranking" aria-current="page">Peringkat</button><button type="button"
+            data-benchmark="heatmap">Peta panas</button><button type="button" data-benchmark="similar">Daerah
+            mirip</button><button type="button" data-benchmark="regional">Provinsi dan pulau</button></nav>
+        <div class="benchmark-toolbar card"><label class="select-label">Indikator<select id="benchmark-metric"
+              aria-label="Indikator peringkat">
+              <option value="digital">Kesiapan digital</option>
+              <option value="growth">Pertumbuhan ekonomi</option>
+              <option value="capita">Ekonomi per penduduk</option>
+            </select></label><label class="select-label" id="pillar-select-wrap" hidden>Pilar/subpilar<select
+              id="benchmark-component" aria-label="Pilih pilar atau subpilar"></select></label><label
+            class="select-label">Cakupan daerah<select id="benchmark-coverage" data-k="rank-view"
+              aria-label="Cakupan daerah pada Benchmark">
+              <option value="all">Semua</option>
+              <option value="top">10 teratas</option>
+              <option value="solo">Solo Raya</option>
+              <option value="near">Sekitar Sukoharjo</option>
+            </select></label></div>
+        <div class="benchmark-panel" data-panel="ranking">
+          <article class="card">
+            <div class="card-heading">
+              <div>
+                <h2 id="rank-title">Peringkat daerah</h2>
+                <p id="rank-copy"></p>
+              </div><span class="source-badge" id="rank-n"></span>
+            </div>
+            <div id="rank-chart"></div>
+          </article>
+        </div>
+        <div class="benchmark-panel" data-panel="heatmap" hidden>
+          <article class="card">
+            <div class="card-heading">
+              <div>
+                <h2>Peta panas empat pilar</h2>
+                <p>Skor setiap daerah dalam cakupan pembanding</p>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table id="heat-table-full"></table>
+            </div>
+          </article>
+        </div>
+        <div class="benchmark-panel" data-panel="similar" hidden>
+          <article class="card">
+            <div class="card-heading">
+              <div>
+                <h2>Daerah dengan profil paling mirip</h2>
+                <p>Jarak Euclidean pada skor-z dari empat pilar, pertumbuhan, dan PDRB per penduduk.</p>
+              </div>
+            </div>
+            <div class="control-row similarity-controls"><label class="select-label">Jumlah daerah<select
+                  id="similar-count">
+                  <option value="5">5 daerah</option>
+                  <option value="10">10 daerah</option>
+                </select></label><label class="select-label">Bobot indikator digital–ekonomi<select id="similar-weight">
+                  <option value="90">Lebih menekankan digital</option>
+                  <option value="67" selected>Seimbang</option>
+                  <option value="40">Lebih menekankan ekonomi</option>
+                </select></label></div>
+            <div class="table-wrap">
+              <table id="similar-table"></table>
+            </div>
+          </article>
+        </div>
+        <div class="benchmark-panel" data-panel="regional" hidden>
+          <div class="grid">
+            <article class="card c7">
+              <div class="card-heading">
+                <div>
+                  <h2 id="province-title">Perbandingan provinsi</h2>
+                  <p id="province-copy">Median kabupaten/kota per provinsi</p>
+                </div>
+              </div><label class="select-label">Kelompok pulau<select id="island-filter">
+                  <option>Semua</option>
+                  <option>Sumatera</option>
+                  <option>Jawa</option>
+                  <option>Bali dan Nusa Tenggara</option>
+                  <option>Kalimantan</option>
+                  <option>Sulawesi</option>
+                  <option>Maluku dan Papua</option>
+                  <option>Solo Raya</option>
+                </select></label>
+              <div id="province-chart"></div>
+            </article>
+            <article class="card c5" id="province-detail-card">
+              <div class="card-heading">
+                <div>
+                  <h2 id="province-detail-title">Rincian provinsi</h2>
+                  <p id="province-detail-copy"></p>
+                </div>
+              </div>
+              <div class="table-wrap">
+                <table id="province-table"></table>
+              </div>
+            </article>
+          </div>
+          <article class="card">
+            <div class="card-heading">
+              <div>
+                <h2>Empat tipe perkembangan daerah</h2>
+                <p id="quadrant-copy">Perubahan digital 2022–2024 dan pertumbuhan ekonomi 2022–2025 dibanding median
+                  nasional.</p>
+              </div>
+            </div>
+            <div class="quadrant-grid" id="quadrants"></div>
+          </article>
+        </div>
       </section>
 
       <section id="t-metodologi" data-page="metodologi" tabindex="-1" hidden>
         <div class="source-grid">
-          <article class="source-card source-imdi"><div class="source-icon">01</div><p class="eyebrow">INDEKS DIGITAL</p><h2>IMDI kabupaten dan kota</h2><p>Skor indeks, empat pilar, dan subpilar dari workbook sumber tiap tahun.</p><div class="source-meta"><span>Komdigi</span><span>2022 sampai 2025</span><span>514 daerah/tahun</span></div><div class="source-links"><a href="./data/sources/Data%20Indeks%20Masyarakat%20Digital%20Indonesia%20Kab_Kota%202022.xlsx" download>Unduh workbook 2022</a><a href="./data/sources/Data%20Indeks%20Masyarakat%20Digital%20Indonesia%20Kab_Kota%202023.xlsx" download>2023</a><a href="./data/sources/Data%20Indeks%20Masyarakat%20Digital%20Indonesia%20Kab_Kota%202024.xlsx" download>2024</a><a href="./data/sources/Data%20Indeks%20Masyarakat%20Digital%20Indonesia%20Kab_Kota%202025.xlsx" download>2025</a></div></article>
-          <article class="source-card source-pdrb"><div class="source-icon">02</div><p class="eyebrow">EKONOMI DAERAH</p><h2>PDRB kabupaten dan kota</h2><p>Nilai ADHB, ADHK, pertumbuhan riil, dan PDRB per kapita yang diterbitkan BPS.</p><div class="source-meta"><span>BPS RI</span><span>2021 sampai 2025</span><span>514 daerah</span></div><a class="source-main-link" href="https://www.bps.go.id/id/publication/2026/06/10/234d5061d35a199c70e77766/produk-domestik-regional-bruto-kabupaten-kota-di-indonesia-2021-2025.html" target="_blank" rel="noopener">Buka publikasi BPS</a></article>
-          <article class="source-card source-clean"><div class="source-icon">03</div><p class="eyebrow">DATA UNTUK DASHBOARD</p><h2>Dataset olahan</h2><p>Data IMDI dan PDRB yang telah diselaraskan, dibersihkan, dan dilengkapi variabel turunan untuk perhitungan dashboard.</p><div class="source-meta"><span>514 daerah</span><span>CSV</span><span>441 KB</span></div><a class="source-main-link" href="./data/regions.csv" download>Unduh CSV dashboard</a></article>
+          <article class="source-card source-imdi">
+            <div class="source-icon">01</div>
+            <p class="eyebrow">INDEKS DIGITAL</p>
+            <h2>IMDI kabupaten dan kota</h2>
+            <p>Skor indeks, empat pilar, dan subpilar dari workbook sumber tiap tahun.</p>
+            <div class="source-meta"><span>Komdigi</span><span>2022 sampai 2025</span><span>514 daerah/tahun</span>
+            </div>
+            <div class="source-links"><a
+                href="./data/sources/Data%20Indeks%20Masyarakat%20Digital%20Indonesia%20Kab_Kota%202022.xlsx"
+                download>Unduh workbook 2022</a><a
+                href="./data/sources/Data%20Indeks%20Masyarakat%20Digital%20Indonesia%20Kab_Kota%202023.xlsx"
+                download>2023</a><a
+                href="./data/sources/Data%20Indeks%20Masyarakat%20Digital%20Indonesia%20Kab_Kota%202024.xlsx"
+                download>2024</a><a
+                href="./data/sources/Data%20Indeks%20Masyarakat%20Digital%20Indonesia%20Kab_Kota%202025.xlsx"
+                download>2025</a></div>
+          </article>
+          <article class="source-card source-pdrb">
+            <div class="source-icon">02</div>
+            <p class="eyebrow">EKONOMI DAERAH</p>
+            <h2>PDRB kabupaten dan kota</h2>
+            <p>Nilai ADHB, ADHK, pertumbuhan riil, dan PDRB per kapita yang diterbitkan BPS.</p>
+            <div class="source-meta"><span>BPS RI</span><span>2021 sampai 2025</span><span>514 daerah</span></div><a
+              class="source-main-link"
+              href="https://www.bps.go.id/id/publication/2026/06/10/234d5061d35a199c70e77766/produk-domestik-regional-bruto-kabupaten-kota-di-indonesia-2021-2025.html"
+              target="_blank" rel="noopener">Buka publikasi BPS</a>
+          </article>
+          <article class="source-card source-clean">
+            <div class="source-icon">03</div>
+            <p class="eyebrow">DATA UNTUK DASHBOARD</p>
+            <h2>Dataset olahan</h2>
+            <p>Data IMDI dan PDRB yang telah diselaraskan, dibersihkan, dan dilengkapi variabel turunan untuk
+              perhitungan dashboard.</p>
+            <div class="source-meta"><span>514 daerah</span><span>CSV</span><span>441 KB</span></div><a
+              class="source-main-link" href="./data/regions.csv" download>Unduh CSV dashboard</a>
+          </article>
         </div>
-        <article class="card raw-preview-card"><div class="card-heading"><div><p class="eyebrow">TELUSURI DATA SUMBER</p><h2 id="source-preview-title">Cuplikan workbook IMDI</h2><p id="source-preview-meta">Nilai langsung dari file sumber | pilih tahun dan cari nama daerah</p></div><div class="source-controls"><label class="select-label">Sumber<select id="source-kind"><option value="imdi">IMDI: workbook</option><option value="pdrb">PDRB: ekstrak tabel publikasi</option></select></label><label class="select-label">Tahun<select id="source-year"></select></label><label class="search-label">Cari daerah<input id="source-search" type="search" placeholder="Contoh: Sukoharjo" autocomplete="off"></label></div></div><div class="source-table-note" id="source-table-note" role="status"></div><div class="table-wrap source-table-wrap"><table id="source-preview"></table></div><p class="table-note" id="source-preview-note"></p></article>
+        <article class="card raw-preview-card">
+          <div class="card-heading">
+            <div>
+              <p class="eyebrow">TELUSURI DATA SUMBER</p>
+              <h2 id="source-preview-title">Cuplikan workbook IMDI</h2>
+              <p id="source-preview-meta">Nilai langsung dari file sumber | pilih tahun dan cari nama daerah</p>
+            </div>
+            <div class="source-controls"><label class="select-label">Sumber<select id="source-kind">
+                  <option value="imdi">IMDI: workbook</option>
+                  <option value="pdrb">PDRB: ekstrak tabel publikasi</option>
+                </select></label><label class="select-label">Tahun<select id="source-year"></select></label><label
+                class="search-label">Cari daerah<input id="source-search" type="search" placeholder="Contoh: Sukoharjo"
+                  autocomplete="off"></label></div>
+          </div>
+          <div class="source-table-note" id="source-table-note" role="status"></div>
+          <div class="table-wrap source-table-wrap">
+            <table id="source-preview"></table>
+          </div>
+          <p class="table-note" id="source-preview-note"></p>
+        </article>
         <div class="grid methodology-grid">
-          <article class="card c12 method-card method-questions"><div class="card-heading"><div><p class="eyebrow">TUJUAN ANALISIS</p><h2>Pertanyaan yang dijawab dashboard</h2></div></div><ol class="question-list"><li>Seberapa siap digital masyarakat Sukoharjo, dan aspek apa yang relatif kuat atau tertinggal?</li><li>Bagaimana pertumbuhan ekonomi dan PDRB per kapita dibandingkan dengan daerah lain?</li><li>Bagaimana posisi Sukoharjo pada cakupan Jawa Tengah dan Indonesia?</li></ol></article>
-          <article class="card c6 method-card"><div class="card-heading"><div><p class="eyebrow">CARA MEMBACA</p><h2>Perhatikan cakupan dan periode</h2></div><span class="method-mark">i</span></div><ul class="reading-guide"><li>IMDI berbasis survei. Metode dan bobot pilar berubah menurut tahun; perbandingan langsung lintas 2024 ke 2025 tidak dilakukan.</li><li>Angka bersifat deskriptif dan tidak menjelaskan sebab-akibat.</li><li>PDRB per kapita adalah PDRB harga berlaku dibagi jumlah penduduk, bukan ukuran kesejahteraan.</li><li>Perhatikan status data dan catatan pada publikasi BPS.</li></ul><div class="color-guide"><span><i class="swatch orange"></i>Oranye: Sukoharjo</span><span><i class="swatch gray"></i>Abu-abu: daerah lain</span><span><i class="swatch blue-line"></i>Biru: median</span><span>Peringkat 1 berarti nilai tertinggi</span></div></article>
-          <article class="card c6 method-card"><div class="card-heading"><div><p class="eyebrow">ASAL DATA</p><h2>Transparansi sumber</h2></div><span class="method-mark">i</span></div><dl class="definition-list"><dt>IMDI</dt><dd>Kementerian Komunikasi dan Digital RI | periode 2022 sampai 2025 | <a href="https://bpsdm.komdigi.go.id/downloads/19/20251003065319-Indeks-Masyarakat-Digital-Indonesia-IMDI-2025-E-book.pdf" target="_blank" rel="noopener">buku IMDI 2025</a> | <a href="https://imdi.sdmdigital.id" target="_blank" rel="noopener">portal IMDI</a> | <a href="https://data.mendeley.com/datasets/9hvb78wmm8/1" target="_blank" rel="noopener">kompilasi Mendeley</a>.</dd><dt>PDRB</dt><dd>Badan Pusat Statistik RI - publikasi PDRB kabupaten dan kota 2021 sampai 2025.</dd><dt>Tanggal akses</dt><dd><span class="placeholder">Lengkapi setelah verifikasi tautan sumber</span></dd></dl></article>
-          <article class="card c12 method-card glossary-card"><div class="card-heading"><div><p class="eyebrow">DEFINISI</p><h2>Istilah pada dashboard</h2></div></div><dl class="glossary"><div><dt>IMDI</dt><dd>Indeks Masyarakat Digital Indonesia dengan skor 0 sampai 100.</dd></div><div><dt>Pilar dan subpilar</dt><dd>Aspek penyusun indeks digital; komponen dapat berubah menurut tahun.</dd></div><div><dt>ADHB dan ADHK</dt><dd>PDRB atas dasar harga berlaku dan harga konstan.</dd></div><div><dt>Median</dt><dd>Nilai tengah setelah data diurutkan.</dd></div><div><dt>Pertumbuhan ekonomi</dt><dd>Perubahan tahunan PDRB atas dasar harga konstan.</dd></div><div><dt>PDRB per kapita</dt><dd>PDRB harga berlaku dibagi jumlah penduduk.</dd></div><div><dt>Skor-z</dt><dd>Jarak nilai dari rata-rata dalam satuan simpangan baku.</dd></div></dl></article>
+          <article class="card c12 method-card method-questions">
+            <div class="card-heading">
+              <div>
+                <p class="eyebrow">TUJUAN ANALISIS</p>
+                <h2>Pertanyaan yang dijawab dashboard</h2>
+              </div>
+            </div>
+            <ol class="question-list">
+              <li>Seberapa siap digital masyarakat Sukoharjo, dan aspek apa yang relatif kuat atau tertinggal?</li>
+              <li>Bagaimana pertumbuhan ekonomi dan PDRB per kapita dibandingkan dengan daerah lain?</li>
+              <li>Bagaimana posisi Sukoharjo pada cakupan Jawa Tengah dan Indonesia?</li>
+            </ol>
+          </article>
+          <article class="card c6 method-card">
+            <div class="card-heading">
+              <div>
+                <p class="eyebrow">CARA MEMBACA</p>
+                <h2>Perhatikan cakupan dan periode</h2>
+              </div><span class="method-mark">i</span>
+            </div>
+            <ul class="reading-guide">
+              <li>IMDI berbasis survei. Metode dan bobot pilar berubah menurut tahun; perbandingan langsung lintas 2024
+                ke 2025 tidak dilakukan.</li>
+              <li>Angka bersifat deskriptif dan tidak menjelaskan sebab-akibat.</li>
+              <li>PDRB per kapita adalah PDRB harga berlaku dibagi jumlah penduduk, bukan ukuran kesejahteraan.</li>
+              <li>Perhatikan status data dan catatan pada publikasi BPS.</li>
+            </ul>
+            <div class="color-guide"><span><i class="swatch orange"></i>Oranye: Sukoharjo</span><span><i
+                  class="swatch gray"></i>Abu-abu: daerah lain</span><span><i class="swatch blue-line"></i>Biru:
+                median</span><span>Peringkat 1 berarti nilai tertinggi</span></div>
+          </article>
+          <article class="card c6 method-card">
+            <div class="card-heading">
+              <div>
+                <p class="eyebrow">ASAL DATA</p>
+                <h2>Transparansi sumber</h2>
+              </div><span class="method-mark">i</span>
+            </div>
+            <dl class="definition-list">
+              <dt>IMDI</dt>
+              <dd>Kementerian Komunikasi dan Digital RI | periode 2022 sampai 2025 | <a
+                  href="https://bpsdm.komdigi.go.id/downloads/19/20251003065319-Indeks-Masyarakat-Digital-Indonesia-IMDI-2025-E-book.pdf"
+                  target="_blank" rel="noopener">buku IMDI 2025</a> | <a href="https://imdi.sdmdigital.id"
+                  target="_blank" rel="noopener">portal IMDI</a> | <a
+                  href="https://data.mendeley.com/datasets/9hvb78wmm8/1" target="_blank" rel="noopener">kompilasi
+                  Mendeley</a>.</dd>
+              <dt>PDRB</dt>
+              <dd>Badan Pusat Statistik RI - publikasi PDRB kabupaten dan kota 2021 sampai 2025.</dd>
+            </dl>
+          </article>
+          <article class="card c12 method-card glossary-card">
+            <div class="card-heading">
+              <div>
+                <p class="eyebrow">DEFINISI</p>
+                <h2>Istilah pada dashboard</h2>
+              </div>
+            </div>
+            <dl class="glossary">
+              <div>
+                <dt>IMDI</dt>
+                <dd>Indeks Masyarakat Digital Indonesia dengan skor 0 sampai 100.</dd>
+              </div>
+              <div>
+                <dt>Pilar dan subpilar</dt>
+                <dd>Aspek penyusun indeks digital; komponen dapat berubah menurut tahun.</dd>
+              </div>
+              <div>
+                <dt>ADHB dan ADHK</dt>
+                <dd>PDRB atas dasar harga berlaku dan harga konstan.</dd>
+              </div>
+              <div>
+                <dt>Median</dt>
+                <dd>Nilai tengah setelah data diurutkan.</dd>
+              </div>
+              <div>
+                <dt>Pertumbuhan ekonomi</dt>
+                <dd>Perubahan tahunan PDRB atas dasar harga konstan.</dd>
+              </div>
+              <div>
+                <dt>PDRB per kapita</dt>
+                <dd>PDRB harga berlaku dibagi jumlah penduduk.</dd>
+              </div>
+              <div>
+                <dt>Skor-z</dt>
+                <dd>Jarak nilai dari rata-rata dalam satuan simpangan baku.</dd>
+              </div>
+            </dl>
+          </article>
         </div>
-        <article class="card clean-preview-card"><div class="card-heading"><div><p class="eyebrow">DATA SIAP ANALISIS</p><h2>Dataset yang dibaca dashboard</h2><p id="data-preview-note">Data gabungan yang telah dibersihkan | 514 daerah | nilai mengikuti tahun akhir slider</p></div><label class="search-label">Cari daerah<input id="data-search" type="search" placeholder="Contoh: Sukoharjo" autocomplete="off"></label></div><div class="table-wrap"><table id="data-preview"></table></div></article>
+        <article class="card clean-preview-card">
+          <div class="card-heading">
+            <div>
+              <p class="eyebrow">DATA SIAP ANALISIS</p>
+              <h2>Dataset yang dibaca dashboard</h2>
+              <p id="data-preview-note">Data gabungan yang telah dibersihkan | 514 daerah | nilai mengikuti tahun akhir
+                slider</p>
+            </div><label class="search-label">Cari daerah<input id="data-search" type="search"
+                placeholder="Contoh: Sukoharjo" autocomplete="off"></label>
+          </div>
+          <div class="table-wrap">
+            <table id="data-preview"></table>
+          </div>
+        </article>
       </section>
       <footer>Proyek Kerja Praktik Sains Data · BPS Kabupaten Sukoharjo · Seluruh angka bersifat deskriptif.</footer>
     </main>
@@ -98,4 +467,5 @@
   <script src="./assets/js/dashboard-data.js" defer></script>
   <script src="./assets/js/dashboard.js" defer></script>
 </body>
+
 </html>
